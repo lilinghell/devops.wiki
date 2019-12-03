@@ -3,3 +3,8 @@
   * 企业
     * [企业信息](https://github.com/lilinghell/devops/wiki/Enterprise)
     * [企业用户信息](https://github.com/lilinghell/devops/wiki/Enterprise_Users)
+  * 项目
+    * [dashboard](https://github.com/lilinghell/devops/wiki/Dashboard)
+    * [应用](https://github.com/lilinghell/devops/wiki/Application)
+    * [需求](https://github.com/lilinghell/devops/wiki/Requirement)
+    * [任务](https://github.com/lilinghell/devops/wiki/Task)
