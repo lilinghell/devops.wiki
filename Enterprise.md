@@ -1,4 +1,4 @@
-# enterprise
+# Enterprise
 超级管理员添加企业信息
 ## 企业信息列表
 ![企业信息](https://github.com/lilinghell/devops/blob/master/doc/img/qiyeguanli_01.jpg)
