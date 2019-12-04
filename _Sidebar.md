@@ -19,5 +19,5 @@
      * 设置
        * [基本信息](https://github.com/lilinghell/devops/wiki/Setting_ProjectInfo)
        * [成员信息](https://github.com/lilinghell/devops/wiki/Setting_ProjectUser)
-       * [模块信息](https://github.com/lilinghell/devops/wiki/Setting_ProjectMoudle)
+       * [模块信息](https://github.com/lilinghell/devops/wiki/Setting_ProjectModule)
        * [标签信息](https://github.com/lilinghell/devops/wiki/Setting_ProjectTag)
