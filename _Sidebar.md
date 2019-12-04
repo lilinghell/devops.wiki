@@ -8,3 +8,11 @@
     * [应用](https://github.com/lilinghell/devops/wiki/Application)
     * [需求](https://github.com/lilinghell/devops/wiki/Requirement)
     * [任务](https://github.com/lilinghell/devops/wiki/Task)
+    * 设计
+      * [服务接口](https://github.com/lilinghell/devops/wiki/Designs_Interface)
+    * 测试
+      * [环境配置](https://github.com/lilinghell/devops/wiki/Test_Env)
+      * [用例库](https://github.com/lilinghell/devops/wiki/Test_Cases)
+      * 测试计划
+        * [计划](https://github.com/lilinghell/devops/wiki/Test_Plan)
+        * [auto计划](https://github.com/lilinghell/devops/wiki/Test_AutoPlan)
