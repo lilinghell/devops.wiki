@@ -16,3 +16,8 @@
       * 测试计划
         * [计划](https://github.com/lilinghell/devops/wiki/Test_Plan)
         * [auto计划](https://github.com/lilinghell/devops/wiki/Test_AutoPlan)
+     * 设置
+       * [项目基本信息](https://github.com/lilinghell/devops/wiki/Setting_ProjectInfo)
+       * [项目成员信息](https://github.com/lilinghell/devops/wiki/Setting_ProjectUser)
+       * [项目模块信息](https://github.com/lilinghell/devops/wiki/Setting_ProjectMoudle)
+       * [项目标签信息](https://github.com/lilinghell/devops/wiki/Setting_ProjectTag)
