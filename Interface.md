@@ -17,3 +17,5 @@
 ![接口编辑CODE](https://github.com/lilinghell/devops/blob/master/doc/img/interface_08.jpg)
 ### UI模式
 todo
+## 接口运行
+![接口运行](https://github.com/lilinghell/devops/blob/master/doc/img/interface_09.jpg)
