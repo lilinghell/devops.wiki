@@ -1,8 +1,8 @@
 * 文档  
   * [Home](https://github.com/lilinghell/devops/wiki)
   * 企业
-    * [企业信息](https://github.com/lilinghell/devops/wiki/Enterprise)
-    * [企业用户信息](https://github.com/lilinghell/devops/wiki/Enterprise_Users)
+    * [企业](https://github.com/lilinghell/devops/wiki/Enterprise)
+    * [企业用户](https://github.com/lilinghell/devops/wiki/Enterprise_Users)
   * 项目
     * [dashboard](https://github.com/lilinghell/devops/wiki/Dashboard)
     * [应用](https://github.com/lilinghell/devops/wiki/Application)
